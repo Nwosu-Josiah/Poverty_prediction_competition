@@ -151,42 +151,6 @@ The logit transformation produced the largest performance improvement.
 
 ---
 
-## Repository Structure
-
-Poverty_prediction_competition/
-│
-├── data/
-│ ├── train.csv
-│ ├── test.csv
-│ └── processed/
-│ ├── train_processed.csv
-│ └── test_processed.csv
-│
-├── models/
-│ ├── xgboost_model.joblib
-│ ├── encoder.joblib
-│ ├── features.pkl
-│ └── logit_params.csv
-│
-├── outputs/
-│ ├── predicted_household_consumption.csv
-│ └── predicted_poverty_distribution.csv
-│
-├── src/
-│ ├── preprocessing.py
-│ ├── inference.py
-│ ├── core/
-│ ├── features/
-│ ├── io/
-│ ├── models/
-│ └── poverty/
-│
-├── requirements.txt
-└── README.md
-
-
----
-
 ## Installation
 
 Create environment and install dependencies:
